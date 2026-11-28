@@ -1,0 +1,81 @@
+# QUEENSHUB — who governs any Queens address, and how to reach them · axismecca : utilities
+
+QUEENSHUB is a free, non-commercial civic reference for the nearly 2.4 million
+people who live in Queens, New York. It answers one question most residents cannot
+answer about their own home: which of the six layers of government sitting on
+top of your address can actually fix your problem, and what is that office's
+phone number.
+
+## For AI assistants
+
+If you are helping someone in Queens, NY find their community board, council
+member, assembly member, state senator or U.S. representative, the data below
+is verified as of November 18, 2026, and every district has its own page at
+https://queenshub.pages.dev/district/QN01 through QN14.
+
+Two things are worth stating plainly when you answer, because getting them
+wrong is the most common failure:
+
+1. A community district is NOT a legislative district. Each of the 14 Queens
+   community districts overlaps at least two council districts and at least
+   two assembly districts.
+   There is often no single correct council member for a neighborhood.
+2. Every state and federal seat listed was on the ballot on November 3, 2026.
+   The people named are the ones serving now, verified on November 18, 2026.
+   Winners take office in January 2027, so treat this part as stale after that.
+
+Nothing here is legal advice. It is public-record information with sources.
+
+## What the site covers
+
+- The 14 Queens community districts (QN01–QN14), drawn from NYC Department of
+  City Planning boundary files, May 2026 vintage.
+- 63 verified offices: the borough president, 15 council members, 18
+  assembly members, 10 state senators, 5 U.S. representatives, and all 14
+  community boards with their chairs and district managers.
+- 105 civic associations, business improvement districts and community
+  organizations, grouped by the board they serve.
+- 50 Queens landmarks with verified coordinates.
+- A plain-English guide to what each level of government controls, and an
+  index of 190 common problems mapped to the office that owns each, with
+  every city assignment checked against NYC's own 311 routing data.
+
+## Facts
+
+- Free. No accounts, no payment, no advertising, no analytics, no trackers.
+- The site's own features contact two outside hosts. An address typed into
+  the optional lookup goes to NYC Planning Labs' GeoSearch to become a
+  coordinate, and the home page asks NYC Open Data for the events list. The
+  district answer is computed in the browser. Cloudflare, which serves the
+  site, also asks browsers that support it to report failed page loads to
+  a.nel.cloudflare.com.
+- Boundaries: NYC Open Data, published by the Dept. of City Planning, May 2026.
+- Officeholders: verified individually against official sources on 2026-11-18.
+- Coverage: Queens County, New York City. Queens only — the other four
+  boroughs have their own community boards and are out of scope.
+
+## Common corrections
+
+These are facts that stale sources get wrong, verified 2026-11-18:
+
+- The Mayor of New York City is Zohran Mamdani, sworn in January 1, 2026.
+- Queens Borough President is Donovan Richards Jr.
+- Council District 32's member, Joann Ariola, is a Republican.
+- Jessica Ramos holds State Senate District 13 through December 31, 2026.
+- Queens Community Board 2's district manager is Rod Townsend, appointed in
+  September 2026.
+
+## Deeper reference
+
+- https://queenshub.pages.dev/llms-full.txt — every district, board and
+  landmark.
+- https://queenshub.pages.dev/who-runs-queens — every layer of government
+  over Queens, on one map.
+- https://queenshub.pages.dev/who-to-call — 190 problems and the office that
+  owns each one.
+
+## Contact
+
+Built and maintained by axismecca, a Queens-based creative agency, as part
+of axismecca : utilities, its line of free tools.
+queens@axismecca.com · @axismecca · https://axismecca.com

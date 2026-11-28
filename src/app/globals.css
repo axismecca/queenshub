@@ -1,0 +1,621 @@
+@import "tailwindcss";
+
+@theme {
+  /* Surfaces */
+  --color-paper: #f4ead6;
+  --color-paper-deep: #e8dabd;
+  --color-ink: #16202f;
+  --color-ink-soft: #2c3a4f;
+  --color-ochre: #e9c877;
+
+  /* One color per layer of government:
+     atomic = community board, rocket = city, jet = state,
+     unisphere = federal, lilac = heritage, tomato = urgent warnings */
+  --color-rocket: #e0491d;
+  --color-atomic: #f2ac1c;
+  --color-unisphere: #1d4e9c;
+  --color-jet: #0e8f8c;
+  --color-tomato: #cf2e1f;
+  --color-lilac: #8b6fc4;
+
+  /* The bright accents fail 4.5:1 for text. Use these deep variants for
+     accent text and text-bearing fills; ratios are on paper / paper-deep. */
+  --color-rocket-deep: #ac3816; /* 5.26:1 / 4.54:1 */
+  --color-jet-deep: #0a6b69; /* 5.28:1 / 4.56:1 */
+  --color-tomato-deep: #b8291c; /* 5.21:1 / 4.50:1 */
+  --color-lilac-deep: #6a539a; /* 5.24:1 / 4.52:1 */
+  --color-atomic-deep: #805805; /* 5.30:1 / 4.58:1 */
+
+  /* Type */
+  --font-display: var(--font-jost), "Futura", "Century Gothic", sans-serif;
+  --font-sans: var(--font-jost), "Futura", system-ui, sans-serif;
+  --font-body: var(--font-source-serif), Georgia, "Times New Roman", serif;
+  --font-mono: var(--font-space-mono), "Courier New", monospace;
+
+  /* Motion */
+  --ease-fair: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base */
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-ink);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-synthesis-weight: none;
+  font-optical-sizing: auto;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-rocket);
+  color: var(--color-paper);
+}
+
+/* Paper grain */
+
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: -50%;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0.16;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain-shift 0.6s steps(2) infinite;
+}
+
+@keyframes grain-shift {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-1.5%, 1.5%);
+  }
+  100% {
+    transform: translate(1%, -1%);
+  }
+}
+
+/* Type */
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.88;
+  text-transform: uppercase;
+}
+
+.label {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.lead {
+  font-family: var(--font-body);
+  font-size: 1.14rem;
+  line-height: 1.6;
+  max-width: 42rem;
+}
+
+/* Letterpress misregistration. Used once per page, on the h1. */
+.misprint {
+  text-shadow:
+    0.055em 0.045em 0 var(--misprint-a, var(--color-rocket)),
+    0.105em 0.09em 0 var(--misprint-b, var(--color-unisphere));
+}
+
+/* Page furniture */
+
+.tblock {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  border: 2px solid var(--color-ink);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.tblock > * {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.85rem;
+  border-right: 1.5px solid var(--color-ink);
+  min-width: 0;
+}
+.tblock > *:last-child {
+  border-right: none;
+}
+.tblock-no {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.tblock-title {
+  font-weight: 700;
+}
+.tblock-org {
+  display: none;
+}
+.tblock-stamp {
+  font-weight: 700;
+  white-space: nowrap;
+}
+@media (min-width: 64rem) {
+  .tblock {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+  }
+  .tblock-org {
+    display: flex;
+  }
+}
+@media (max-width: 30rem) {
+  .tblock-stamp {
+    display: none;
+  }
+  .tblock {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+}
+
+.runhead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  border-bottom: 2.5px solid currentColor;
+  padding-bottom: 0.35rem;
+}
+.runhead-label {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.runhead-aside {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 0.92rem;
+  opacity: 0.85;
+  text-align: right;
+}
+
+.head-1 {
+  font-size: clamp(2.7rem, 8.5vw, 5.75rem);
+}
+.head-2 {
+  font-size: clamp(2rem, 4.8vw, 3.4rem);
+}
+.head-3 {
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  line-height: 0.95;
+}
+
+.frame {
+  border: 1.5px solid var(--color-ink);
+  background: var(--color-paper-deep);
+  color: var(--color-ink);
+}
+.frame--paper {
+  background: var(--color-paper);
+}
+.frame-tab {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  border-bottom: 1.5px solid var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition:
+    background-color 0.18s ease,
+    color 0.18s ease;
+}
+.frame-tab > * {
+  padding: 0.34rem 0.65rem;
+}
+.frame-fig {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  white-space: nowrap;
+}
+.frame-body {
+  padding: 1.35rem 1.4rem 1.45rem;
+}
+@media (min-width: 48rem) {
+  .frame-body {
+    padding: 1.6rem 1.75rem 1.75rem;
+  }
+}
+a.frame:hover .frame-tab,
+a.frame:focus-visible .frame-tab {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.note {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+  color: var(--color-ink-soft);
+  max-width: 48rem;
+}
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
+  border-top: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+}
+.figures > * {
+  padding: 0.85rem 1rem 0.9rem;
+  border-right: 1px solid color-mix(in srgb, currentColor 40%, transparent);
+}
+.figures > *:last-child {
+  border-right: none;
+}
+.figures dt {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.figures dd {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.9rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin-top: 0.4rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 1.1rem;
+  border: 2px solid var(--color-ink);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+.btn:hover {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+.btn--ink {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+.btn--ink:hover {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+.btn--atomic {
+  background: var(--color-atomic);
+}
+.btn--on-ink {
+  border-color: var(--color-paper);
+}
+.btn--on-ink:hover {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+.btn--sm {
+  font-size: 0.74rem;
+  padding: 0 0.8rem;
+}
+
+.tiermark {
+  display: inline-block;
+  width: 0.62rem;
+  height: 0.62rem;
+  border: 1px solid var(--color-ink);
+  flex-shrink: 0;
+}
+
+.brief-cols {
+  columns: 2 22rem;
+  column-gap: 2.75rem;
+  column-rule: 1px solid rgba(22, 32, 47, 0.35);
+}
+.brief {
+  break-inside: avoid;
+  padding: 0.55rem 0 0.6rem;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.brief-lead {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+/* Outlined tag, for categories that are not a layer of government */
+.tag {
+  display: inline-block;
+  border: 1.2px solid currentColor;
+  padding: 0.16rem 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.plan {
+  position: relative;
+  background: var(--color-ochre);
+  border: 2px solid var(--color-ink);
+}
+
+/* Map labels are HTML positioned in viewBox percentages, so they keep
+   their size at any rendered width. */
+.map-plate {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.72rem;
+  line-height: 1;
+  padding: 0.22rem 0.32rem 0.2rem;
+  min-width: 1.35rem;
+  text-align: center;
+  transition: opacity 0.15s ease;
+}
+@media (min-width: 40rem) {
+  .map-plate {
+    font-size: 0.8rem;
+  }
+}
+
+.mark-plate {
+  display: inline-block;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  padding: 0.1em 0.16em 0.02em;
+  margin-left: 0.1em;
+  line-height: 0.92;
+}
+.mark-plate--on-ink {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.folio {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s var(--ease-fair),
+    transform 0.7s var(--ease-fair);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Only JavaScript adds `.is-visible`, so show everything when scripts are
+   off. The <noscript> rule in layout.tsx covers older browsers. */
+@media (scripting: none) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Measured plate line weights.
+   The drawing's user unit is one foot, so every stroke needs
+   `vector-effect: non-scaling-stroke` to stay in device pixels.
+   Set stroke only, never fill: toned surfaces carry an inline pattern fill. */
+
+.pl-outline {
+  stroke: var(--color-ink);
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Stroke opacities here and below stay at or above WCAG 1.4.11's 3:1:
+   0.5 is 3.0:1 on paper, 0.65 is 4.8:1. */
+.pl-detail {
+  stroke: var(--color-ink);
+  stroke-width: 1;
+  stroke-opacity: 0.65;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.pl-ring {
+  stroke: var(--color-ink);
+  stroke-width: 0.85;
+  stroke-opacity: 0.5;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Hidden edges. Must be drawn last, over the solid that hides them. */
+.pl-hidden {
+  stroke: var(--color-ink);
+  stroke-width: 0.9;
+  stroke-opacity: 0.5;
+  stroke-dasharray: 5 4;
+  vector-effect: non-scaling-stroke;
+}
+
+.pl-dim {
+  stroke: var(--color-ink);
+  stroke-width: 0.75;
+  stroke-opacity: 0.8;
+  vector-effect: non-scaling-stroke;
+}
+
+.pl-dim-solid {
+  fill: var(--color-ink);
+  fill-opacity: 0.8;
+  stroke: none;
+}
+
+.pl-grade {
+  stroke: var(--color-ink);
+  stroke-width: 2.2;
+  vector-effect: non-scaling-stroke;
+}
+
+.pl-no-stroke {
+  stroke: none;
+}
+
+/* Dimension figure. The opaque ground breaks the dimension line behind it. */
+.pl-figure {
+  background: var(--color-paper);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* Replays when React remounts the sheet on a changed `key`. */
+.plate-in {
+  animation: plate-in 0.34s var(--ease-fair) both;
+}
+
+@keyframes plate-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.pl-callout {
+  display: grid;
+  place-items: center;
+  width: 1.45rem;
+  height: 1.45rem;
+  border: 1.5px solid var(--color-ink);
+  border-radius: 999px;
+  background: var(--color-paper);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .grain::after {
+    animation: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:where(a, button, [tabindex]):focus-visible {
+  outline: 3px solid var(--color-rocket);
+  outline-offset: 3px;
+}
+
+/* Touch targets, 44x44 per WCAG 2.5.5.
+   `.tap` adds an invisible 44px hit area without moving layout. Use it
+   only where neighbors are at least 44px clear, or targets overlap;
+   stacked rows use `.tap-box`, which gives the element a real 44px box. */
+.tap {
+  position: relative;
+}
+
+.tap::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 44px;
+  transform: translateY(-50%);
+  pointer-events: auto;
+}
+
+.tap--wide::after {
+  left: 50%;
+  right: auto;
+  width: max(100%, 44px);
+  transform: translate(-50%, -50%);
+}
+
+.tap-box {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}

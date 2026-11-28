@@ -1,0 +1,11 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QUEENSHUB">
+  <!-- The Unisphere, reduced to what survives at 16px: a globe and two
+       orbit rings. Fair palette — ink ground, atomic gold sphere,
+       rocket orange orbits. -->
+  <rect width="64" height="64" fill="#16202f"/>
+  <circle cx="32" cy="32" r="18" fill="#f2ac1c"/>
+  <g fill="none" stroke="#e0491d" stroke-width="3.5">
+    <ellipse cx="32" cy="32" rx="23" ry="9.5" transform="rotate(-30 32 32)"/>
+    <ellipse cx="32" cy="32" rx="23" ry="9.5" transform="rotate(30 32 32)"/>
+  </g>
+</svg>

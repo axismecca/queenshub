@@ -1,0 +1,20 @@
+# Cloudflare Pages redirects. A static export has no server to run Next's own.
+/government /who-runs-queens 301
+/index.html / 301
+
+# Pages matches paths case-sensitively, so lowercase district codes redirect.
+/district/qn01 /district/QN01 301
+/district/qn02 /district/QN02 301
+/district/qn03 /district/QN03 301
+/district/qn04 /district/QN04 301
+/district/qn05 /district/QN05 301
+/district/qn06 /district/QN06 301
+/district/qn07 /district/QN07 301
+/district/qn08 /district/QN08 301
+/district/qn09 /district/QN09 301
+/district/qn10 /district/QN10 301
+/district/qn11 /district/QN11 301
+/district/qn12 /district/QN12 301
+/district/qn13 /district/QN13 301
+/district/qn14 /district/QN14 301
+/district / 301

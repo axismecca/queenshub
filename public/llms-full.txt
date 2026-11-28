@@ -1,0 +1,454 @@
+# QUEENSHUB — full reference · axismecca : utilities
+
+Every Queens community district, its board, and every elected official whose
+district covers it. Verified 2026-11-18. Source: NYC Open Data
+(Dept. of City Planning boundary files, May 2026) plus individual verification
+against each office's own published source.
+
+Before quoting any of this:
+
+- A community district is not a legislative district. Each one overlaps
+  several council and assembly districts, so a neighborhood often has no single
+  correct council member. The percentages below are the share of the community
+  district's land area that each legislative district covers.
+- Every state and federal seat listed was on the ballot November 3, 2026. These
+  are the people serving now. Winners take office in January 2027, so this
+  part is stale after that.
+- Council members are mid-term (elected Nov 2025, four-year terms) and stable
+  until 2029.
+- Community board chairs turn over annually, most seated in spring.
+
+## Community District 1 — Astoria-Queensbridge
+
+Page: https://queenshub.pages.dev/district/QN01
+Neighborhoods: Astoria, Old Astoria, Ditmars, Steinway, Long Island City (part), Queensbridge, Ravenswood, Garden Bay, Woodside (part)
+Land area: 6.2 square miles
+
+Community Board:
+  - Chair: Evie Hantzopoulos
+  - District manager: Florence Koulouris
+  - Phone: 718-626-1021
+  - Email: qn01@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb1/index.page
+  - Meets: Full Board / Public Hearing: third Tuesday of the month at 6:30 PM (September through June), held in person at The Marquee at Astoria (formerly Astoria World Manor), 25-22 Astoria Boulevard. Cabinet meeting: second Thursday, 9:30 AM.
+
+Elected officials covering this district:
+  - Council District 22 — Tiffany Cabán, Democratic, 718-274-4500 (covers 81% of the district)
+  - Council District 26 — Julie Won, Democratic, 718-383-9566 (covers 17% of the district)
+  - Council District 25 — Shekar Krishnan, Democratic, 718-803-6373 (covers 2% of the district)
+  - Assembly District 36 — Diana C. Moreno, Democratic, 718-545-3889 (covers 46% of the district)
+  - Assembly District 34 — Jessica González-Rojas, Democratic, 718-457-0384 (covers 37% of the district)
+  - Assembly District 30 — Steven Raga, Democratic, 718-651-3185 (covers 2% of the district)
+  - Assembly District 37 — Claire Valdez, Democratic, 718-784-3194 (covers 2% of the district)
+  - Assembly District 35 — Larinda C. Hooks, Democratic, 718-457-3615 (covers 2% of the district)
+  - Senate District 59 — Kristen Gonzalez, Democratic, 718-765-6674 (covers 39% of the district)
+  - Senate District 11 — Toby Ann Stavisky, Democratic, 718-445-0004 (covers 31% of the district)
+  - Senate District 12 — Aber Kawas, Democratic, 718-728-0960 (covers 30% of the district)
+  - Congressional District 14 — Alexandria Ocasio-Cortez, Democratic, 718-662-5970 (covers 74% of the district)
+  - Congressional District 7 — Nydia M. Velázquez, Democratic, (718) 340-6244 (covers 25% of the district)
+  - Congressional District 6 — Grace Meng, Democratic, (718) 358-6364 (covers 1% of the district)
+
+Landmarks: Astoria Park, Bohemian Hall & Beer Garden, Ed Koch Queensboro Bridge, Hell Gate Bridge, Kaufman Astoria Studios, Marine Air Terminal, Museum of the Moving Image, Noguchi Museum, Socrates Sculpture Park, Steinway & Sons Factory
+Civic groups (7): Astoria Homeowners, Tenants and Business Civic Association, Central Astoria Local Development Coalition, Greater Astoria Historical Society, Old Astoria Neighborhood Association, Steinway Astoria Partnership, Variety Boys & Girls Club of Queens, Dutch Kills Civic Association
+
+## Community District 2 — Long Island City-Sunnyside-Woodside
+
+Page: https://queenshub.pages.dev/district/QN02
+Neighborhoods: Long Island City, Sunnyside, Woodside, Maspeth (small part)
+Land area: 5.0 square miles
+
+Community Board:
+  - Chair: Anatole Ashraf
+  - District manager: Rod Townsend
+  - Phone: 718-533-8773
+  - Email: qn02@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb2/index.page
+  - Meets: Regular monthly meeting and public hearing: first Thursday of the month, 6:30 PM. Meetings have been held in person at Sunnyside Community Services, 43-31 39th Street, Ground Floor; check the board's agenda for the venue. Cabinet meeting: fourth Tuesday, 10:30 AM.
+
+Elected officials covering this district:
+  - Council District 26 — Julie Won, Democratic, 718-383-9566 (covers 99% of the district)
+  - Council District 25 — Shekar Krishnan, Democratic, 718-803-6373 (covers 2% of the district)
+  - Assembly District 37 — Claire Valdez, Democratic, 718-784-3194 (covers 67% of the district)
+  - Assembly District 30 — Steven Raga, Democratic, 718-651-3185 (covers 26% of the district)
+  - Assembly District 36 — Diana C. Moreno, Democratic, 718-545-3889 (covers 7% of the district)
+  - Senate District 12 — Aber Kawas, Democratic, 718-728-0960 (covers 81% of the district)
+  - Senate District 59 — Kristen Gonzalez, Democratic, 718-765-6674 (covers 19% of the district)
+  - Congressional District 7 — Nydia M. Velázquez, Democratic, (718) 340-6244 (covers 80% of the district)
+  - Congressional District 6 — Grace Meng, Democratic, (718) 358-6364 (covers 20% of the district)
+
+Landmarks: Calvary Cemetery, Gantry Plaza State Park, MoMA PS1, Silvercup Studios, Sunnyside Gardens Historic District
+Civic groups (7): Adhikaar for Human Rights and Social Justice, Long Island City Partnership, Sunnyside Community Services, Sunnyside Gardens Preservation Alliance, Sunnyside Shines BID, Court Square Civic Association, Hunters Point Civic Association
+
+## Community District 3 — Jackson Heights-East Elmhurst
+
+Page: https://queenshub.pages.dev/district/QN03
+Neighborhoods: Jackson Heights, East Elmhurst, North Corona, LaGuardia Airport
+Land area: 3.0 square miles
+
+Community Board:
+  - Chair: Dr. Richard Mullings
+  - District manager: Giovanna A. Reid
+  - Phone: 718-458-2707
+  - Email: communityboard@queenscb3.cityofnewyork.us
+  - Website: https://queenscb3.cityofnewyork.us/
+  - Meets: Monthly board meeting and public hearing: third Thursday of the month, 7:00 PM. The place changes from month to month: recent meetings were at I.S. 227Q Louis Armstrong School, 32-02 Junction Boulevard, East Elmhurst; The Renaissance Charter School, 35-59 81st Street, Jackson Heights; and Langston Hughes Library, 100-01 Northern Boulevard. Check the board's agenda for the place.
+
+Elected officials covering this district:
+  - Council District 21 — Shanel Thomas-Henry, Democratic, 718-651-1917 (covers 50% of the district)
+  - Council District 25 — Shekar Krishnan, Democratic, 718-803-6373 (covers 38% of the district)
+  - Council District 22 — Tiffany Cabán, Democratic, 718-274-4500 (covers 12% of the district)
+  - Assembly District 35 — Larinda C. Hooks, Democratic, 718-457-3615 (covers 47% of the district)
+  - Assembly District 34 — Jessica González-Rojas, Democratic, 718-457-0384 (covers 37% of the district)
+  - Assembly District 39 — Catalina Cruz, Democratic, 718-458-5367 (covers 10% of the district)
+  - Assembly District 30 — Steven Raga, Democratic, 718-651-3185 (covers 7% of the district)
+  - Senate District 13 — Jessica Ramos, Democratic, 718-205-3881 (covers 96% of the district)
+  - Senate District 12 — Aber Kawas, Democratic, 718-728-0960 (covers 2% of the district)
+  - Senate District 11 — Toby Ann Stavisky, Democratic, 718-445-0004 (covers 2% of the district)
+  - Congressional District 14 — Alexandria Ocasio-Cortez, Democratic, 718-662-5970 (covers 94% of the district)
+  - Congressional District 6 — Grace Meng, Democratic, (718) 358-6364 (covers 6% of the district)
+
+Landmarks: Jackson Heights Historic District, Louis Armstrong House Museum
+Civic groups (1): 82nd Street Partnership
+
+## Community District 4 — Elmhurst-Corona
+
+Page: https://queenshub.pages.dev/district/QN04
+Neighborhoods: Corona (south of Roosevelt Avenue), Corona Heights, Elmhurst, Newtown
+Land area: 2.4 square miles
+
+Community Board:
+  - Chair: Marialena Giampino
+  - District manager: Christian Cassagnol
+  - Phone: 718-760-3141
+  - Email: qn04@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb4/index.page
+  - Meets: Second Tuesday of the month, 7:00 PM; public hearings (when applicable) begin at 6:30 PM. Subject to change for holidays. Meeting locations vary - the board directs the public to its monthly newsletter or to call the office to confirm the venue.
+
+Elected officials covering this district:
+  - Council District 25 — Shekar Krishnan, Democratic, 718-803-6373 (covers 41% of the district)
+  - Council District 21 — Shanel Thomas-Henry, Democratic, 718-651-1917 (covers 40% of the district)
+  - Council District 30 — Phil Wong, Democratic, 718-366-3900 (covers 19% of the district)
+  - Assembly District 39 — Catalina Cruz, Democratic, 718-458-5367 (covers 44% of the district)
+  - Assembly District 30 — Steven Raga, Democratic, 718-651-3185 (covers 35% of the district)
+  - Assembly District 35 — Larinda C. Hooks, Democratic, 718-457-3615 (covers 17% of the district)
+  - Assembly District 34 — Jessica González-Rojas, Democratic, 718-457-0384 (covers 4% of the district)
+  - Senate District 13 — Jessica Ramos, Democratic, 718-205-3881 (covers 66% of the district)
+  - Senate District 12 — Aber Kawas, Democratic, 718-728-0960 (covers 34% of the district)
+  - Congressional District 6 — Grace Meng, Democratic, (718) 358-6364 (covers 90% of the district)
+  - Congressional District 14 — Alexandria Ocasio-Cortez, Democratic, 718-662-5970 (covers 10% of the district)
+
+Landmarks: Flushing Meadows Corona Park, New York Hall of Science, New York State Pavilion, Queens International Night Market, Queens Museum, The Lemon Ice King of Corona, Unisphere, USTA Billie Jean King National Tennis Center
+Civic groups (1): Newtown Civic Association
+
+## Community District 5 — Ridgewood-Maspeth-Middle Village
+
+Page: https://queenshub.pages.dev/district/QN05
+Neighborhoods: Ridgewood, Glendale, Middle Village, Maspeth, Woodside (small portion), Rego Park (small portion)
+Land area: 7.5 square miles
+
+Community Board:
+  - Chair: Walter H. Sanchez
+  - District manager: Gary Giordano
+  - Phone: 718-366-1834
+  - Email: qn05@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb5/index.page
+  - Meets: Full board meeting: usually the second Wednesday of the month, 7:30 PM, at Christ the King High School, 68-02 Metropolitan Avenue, Middle Village, NY 11379 (recent meetings were in the school cafeteria). Dates move for holidays and other reasons, so check the board's meeting notice. Meetings are livestreamed on YouTube. Cabinet meeting: first Wednesday of every other month, 10:00 AM.
+
+Elected officials covering this district:
+  - Council District 30 — Phil Wong, Democratic, 718-366-3900 (covers 66% of the district)
+  - Council District 32 — Joann Ariola, Republican, 718-738-1083 (Howard Beach office); 718-318-6411 (Rockaway office) (covers 24% of the district)
+  - Council District 34 — Jennifer Gutiérrez, Democratic, 718-963-3141 (covers 9% of the district)
+  - Assembly District 38 — Jenifer Rajkumar, Democratic, 718-805-0950 (covers 30% of the district)
+  - Assembly District 28 — Andrew Hevesi, Democratic, 718-263-5595 (covers 29% of the district)
+  - Assembly District 37 — Claire Valdez, Democratic, 718-784-3194 (covers 29% of the district)
+  - Assembly District 30 — Steven Raga, Democratic, 718-651-3185 (covers 7% of the district)
+  - Assembly District 39 — Catalina Cruz, Democratic, 718-458-5367 (covers 6% of the district)
+  - Senate District 12 — Aber Kawas, Democratic, 718-728-0960 (covers 43% of the district)
+  - Senate District 15 — Joseph P. Addabbo Jr., Democratic, 718-738-1111 (covers 38% of the district)
+  - Senate District 18 — Julia Salazar, Democratic, 718-573-1726 (covers 19% of the district)
+  - Congressional District 7 — Nydia M. Velázquez, Democratic, (718) 340-6244 (covers 60% of the district)
+  - Congressional District 6 — Grace Meng, Democratic, (718) 358-6364 (covers 40% of the district)
+
+Landmarks: Vander Ende-Onderdonk House
+Civic groups (13): Glendale Property Owners Association, Greater Ridgewood Restoration Corporation, Juniper Park Civic Association, Maspeth Town Hall, Myrtle Avenue BID, Ridgewood Property Owners & Civic Association, Ridgewood Tenants Union, Civics United for Railroad Environmental Solutions (CURES), Communities of Maspeth and Elmhurst Together (COMET), Glendale Civic Association, Liberty Park Homeowners Association, Maspeth West End Block Association, Middle Village Property Owners Civic Association
+
+## Community District 6 — Forest Hills-Rego Park
+
+Page: https://queenshub.pages.dev/district/QN06
+Neighborhoods: Forest Hills, Rego Park
+Land area: 3.0 square miles
+
+Community Board:
+  - Chair: Salua Baida
+  - District manager: Christine Nolan
+  - Phone: 718-263-9250
+  - Email: qn06@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb6/index.page
+  - Meets: Usually the second Wednesday of the month, 7:00 PM, but several 2026 meetings were on a Thursday and the venue changes too, so confirm with the board before you go. Cabinet meeting: fourth Wednesday, 9:30 AM.
+
+Elected officials covering this district:
+  - Council District 29 — Lynn Schulman, Democratic, 718-544-8800 (covers 63% of the district)
+  - Council District 30 — Phil Wong, Democratic, 718-366-3900 (covers 20% of the district)
+  - Council District 24 — James F. Gennaro, Democratic, 718-217-4969 (covers 14% of the district)
+  - Council District 32 — Joann Ariola, Republican, 718-738-1083 (Howard Beach office); 718-318-6411 (Rockaway office) (covers 3% of the district)
+  - Assembly District 28 — Andrew Hevesi, Democratic, 718-263-5595 (covers 69% of the district)
+  - Assembly District 35 — Larinda C. Hooks, Democratic, 718-457-3615 (covers 13% of the district)
+  - Assembly District 27 — Sam Berger, Democratic, 718-969-1508 (covers 12% of the district)
+  - Assembly District 39 — Catalina Cruz, Democratic, 718-458-5367 (covers 6% of the district)
+  - Senate District 15 — Joseph P. Addabbo Jr., Democratic, 718-738-1111 (covers 55% of the district)
+  - Senate District 14 — Leroy Comrie, Democratic, 718-765-6359 (covers 36% of the district)
+  - Senate District 12 — Aber Kawas, Democratic, 718-728-0960 (covers 5% of the district)
+  - Senate District 13 — Jessica Ramos, Democratic, 718-205-3881 (covers 4% of the district)
+  - Congressional District 6 — Grace Meng, Democratic, (718) 358-6364 (covers 97% of the district)
+  - Congressional District 5 — Gregory W. Meeks, Democratic, (718) 725-6000 (covers 2% of the district)
+  - Congressional District 7 — Nydia M. Velázquez, Democratic, (718) 340-6244 (covers under 1% of the district)
+
+Landmarks: Forest Hills Gardens, Forest Hills Stadium
+Civic groups (2): Forest Hills Gardens Corporation, Rego-Forest Preservation Council
+
+## Community District 7 — Flushing-Murray Hill-Whitestone
+
+Page: https://queenshub.pages.dev/district/QN07
+Neighborhoods: Downtown Flushing, East Flushing, Queensboro Hill, Murray Hill, Linden Hill, Auburndale, Bay Terrace, Beechhurst, Clearview, College Point, Malba, Whitestone, Willets Point
+Land area: 11.8 square miles
+
+Community Board:
+  - Chair: Chuck Apelian
+  - District manager: Marilyn McAndrews
+  - Phone: 718-359-2800
+  - Email: qn07@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb7/index.page
+  - Meets: Regular meeting and public hearing: second Monday of each month at 7:00 PM; if a holiday falls on that day the meeting moves to the fourth Monday. Held at St. Luke-Msgr. Tosi Pastoral Center, 16-34 Clintonville Street, Whitestone, NY 11357 (parking across the street). No regular meetings in July or August; date and time subject to change at the Chair's discretion.
+
+Elected officials covering this district:
+  - Council District 19 — Vickie Paladino, Republican, 718-619-8611 (covers 63% of the district)
+  - Council District 20 — Sandra Ung, Democratic, 718-888-8747 (covers 36% of the district)
+  - Council District 21 — Shanel Thomas-Henry, Democratic, 718-651-1917 (covers 1% of the district)
+  - Assembly District 27 — Sam Berger, Democratic, 718-969-1508 (covers 37% of the district)
+  - Assembly District 40 — Ron Kim, Democratic, 718-939-0195 (covers 28% of the district)
+  - Assembly District 26 — Edward C. Braunstein, Democratic, 718-357-3588 (covers 18% of the district)
+  - Assembly District 25 — Nily Rozic, Democratic, 718-820-0241 (covers 17% of the district)
+  - Senate District 11 — Toby Ann Stavisky, Democratic, 718-445-0004 (covers 55% of the district)
+  - Senate District 16 — John C. Liu, Democratic, 718-765-6675 (covers 46% of the district)
+  - Congressional District 6 — Grace Meng, Democratic, (718) 358-6364 (covers 40% of the district)
+  - Congressional District 3 — Thomas R. Suozzi, Democratic, (718) 631-0400 (covers 39% of the district)
+  - Congressional District 14 — Alexandria Ocasio-Cortez, Democratic, 718-662-5970 (covers 20% of the district)
+
+Landmarks: Citi Field, Flushing Chinatown (Downtown Flushing), Flushing Town Hall, Fort Totten, Hindu Temple Society of North America (Ganesh Temple), John Bowne House, Old Quaker Meeting House, Queens Botanical Garden
+Civic groups (19): Bowne House Historical Society, Broadway-Flushing Homeowners' Association, Downtown Flushing Transit Hub BID, Flushing Town Hall (Flushing Council on Culture and the Arts), Guardians of Flushing Bay, MinKwon Center for Community Action, Poppenhusen Institute, Queens Botanical Garden, Bay Terrace Community Alliance, Bowne Park Civic Association, We Love Whitestone, College Point Civic and Taxpayers Association, Greater Whitestone Taxpayers Civic Association, Kissena Park Civic Association, Malba Civic Association, Mitchell Linden Civic Association, North Flushing Civic Association, Queensborough Hill Civic Association, Station Road Civic Association
+
+## Community District 8 — Fresh Meadows-Hillcrest-Briarwood
+
+Page: https://queenshub.pages.dev/district/QN08
+Neighborhoods: Briarwood, Flushing South, Fresh Meadows, Hillcrest, Holliswood, Jamaica Estates, Jamaica Hills, Kew Gardens Hills, Utopia
+Land area: 7.4 square miles
+
+Community Board:
+  - Chair: Martha Taylor
+  - District manager: Marie Adam-Ovide
+  - Phone: 718-264-7895
+  - Email: qn08@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb8/index.page
+  - Meets: General board meeting: second Wednesday of the month, 7:30 PM, held in person at the Hillcrest Jewish Center, 183-02 Union Turnpike, Fresh Meadows. Dates may shift for holidays. Cabinet meeting: first Wednesday, 9:30 AM.
+
+Elected officials covering this district:
+  - Council District 24 — James F. Gennaro, Democratic, 718-217-4969 (covers 73% of the district)
+  - Council District 23 — Linda Lee, Democratic, 718-468-0137 (covers 26% of the district)
+  - Council District 20 — Sandra Ung, Democratic, 718-888-8747 (covers 1% of the district)
+  - Assembly District 25 — Nily Rozic, Democratic, 718-820-0241 (covers 36% of the district)
+  - Assembly District 24 — David I. Weprin, Democratic, 718-454-3027 (covers 33% of the district)
+  - Assembly District 27 — Sam Berger, Democratic, 718-969-1508 (covers 30% of the district)
+  - Assembly District 29 — Alicia Hyndman, Democratic, 718-723-5412 (covers 1% of the district)
+  - Senate District 16 — John C. Liu, Democratic, 718-765-6675 (covers 54% of the district)
+  - Senate District 11 — Toby Ann Stavisky, Democratic, 718-445-0004 (covers 26% of the district)
+  - Senate District 14 — Leroy Comrie, Democratic, 718-765-6359 (covers 20% of the district)
+  - Congressional District 6 — Grace Meng, Democratic, (718) 358-6364 (covers 75% of the district)
+  - Congressional District 5 — Gregory W. Meeks, Democratic, (718) 725-6000 (covers 25% of the district)
+
+Civic groups (2): Jamaica Estates Association, Fresh Meadows Homeowners Civic Association
+
+## Community District 9 — Kew Gardens-Richmond Hill-Woodhaven
+
+Page: https://queenshub.pages.dev/district/QN09
+Neighborhoods: Richmond Hill, Woodhaven, Ozone Park, Kew Gardens
+Land area: 3.9 square miles
+
+Community Board:
+  - Chair: Sherry Algredo
+  - District manager: James S. McClelland
+  - Phone: 718-286-2686
+  - Email: qn09@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb9/index.page
+  - Meets: Regular monthly meeting and public hearing: second Tuesday of the month, 7:15 PM, at Queens Borough Hall, Room 200, 120-55 Queens Boulevard, Kew Gardens, NY 11424. Cabinet meeting: third Thursday of every other month, 10:00 AM.
+
+Elected officials covering this district:
+  - Council District 29 — Lynn Schulman, Democratic, 718-544-8800 (covers 65% of the district)
+  - Council District 32 — Joann Ariola, Republican, 718-738-1083 (Howard Beach office); 718-318-6411 (Rockaway office) (covers 35% of the district)
+  - Assembly District 38 — Jenifer Rajkumar, Democratic, 718-805-0950 (covers 47% of the district)
+  - Assembly District 24 — David I. Weprin, Democratic, 718-454-3027 (covers 34% of the district)
+  - Assembly District 28 — Andrew Hevesi, Democratic, 718-263-5595 (covers 14% of the district)
+  - Assembly District 23 — Stacey Pheffer Amato, Democratic, 718-945-9550 (covers 4% of the district)
+  - Assembly District 27 — Sam Berger, Democratic, 718-969-1508 (covers 1% of the district)
+  - Senate District 15 — Joseph P. Addabbo Jr., Democratic, 718-738-1111 (covers 82% of the district)
+  - Senate District 14 — Leroy Comrie, Democratic, 718-765-6359 (covers 18% of the district)
+  - Congressional District 5 — Gregory W. Meeks, Democratic, (718) 725-6000 (covers 72% of the district)
+  - Congressional District 7 — Nydia M. Velázquez, Democratic, (718) 340-6244 (covers 28% of the district)
+
+Landmarks: Forest Park
+Civic groups (5): Kew Gardens Civic Association, Woodhaven BID, Woodhaven Residents' Block Association, Richmond Hill Historical Society, Sikh Cultural Society Inc.
+
+## Community District 10 — South Ozone Park-Howard Beach
+
+Page: https://queenshub.pages.dev/district/QN10
+Neighborhoods: Howard Beach, Ozone Park, South Ozone Park, Richmond Hill
+Land area: 6.2 square miles
+
+Community Board:
+  - Chair: Betty Braton
+  - District manager: Karyn Petersen
+  - Phone: 718-843-4488
+  - Email: qn10@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb10/index.page
+  - Meets: First Thursday of the month, 7:00 PM, at the Old Mill Yacht Club, 163-15 Cross Bay Boulevard, Howard Beach, NY 11414. Meetings are not usually held in July or August. Cabinet meeting: first Tuesday of every other month, 9:30 AM.
+
+Elected officials covering this district:
+  - Council District 32 — Joann Ariola, Republican, 718-738-1083 (Howard Beach office); 718-318-6411 (Rockaway office) (covers 51% of the district)
+  - Council District 28 — Ty Hankerson, Democratic, 718-206-2068 (East office); 718-307-5759 (West office) (covers 45% of the district)
+  - Council District 29 — Lynn Schulman, Democratic, 718-544-8800 (covers 3% of the district)
+  - Council District 31 — Selvena N. Brooks-Powers, Democratic, 718-471-7014 (Rockaway office); 718-527-4356 (Laurelton office) (covers 2% of the district)
+  - Assembly District 23 — Stacey Pheffer Amato, Democratic, 718-945-9550 (covers 59% of the district)
+  - Assembly District 31 — Khaleel M. Anderson, Democratic, 718-327-1845 (covers 31% of the district)
+  - Assembly District 24 — David I. Weprin, Democratic, 718-454-3027 (covers 10% of the district)
+  - Assembly District 38 — Jenifer Rajkumar, Democratic, 718-805-0950 (covers under 1% of the district)
+  - Senate District 10 — James Sanders Jr., Democratic, 718-523-3069 (covers 50% of the district)
+  - Senate District 15 — Joseph P. Addabbo Jr., Democratic, 718-738-1111 (covers 31% of the district)
+  - Senate District 19 — Roxanne J. Persaud, Democratic, 718-649-7653 (covers 19% of the district)
+  - Congressional District 5 — Gregory W. Meeks, Democratic, (718) 725-6000 (covers 95% of the district)
+  - Congressional District 7 — Nydia M. Velázquez, Democratic, (718) 340-6244 (covers 5% of the district)
+
+Landmarks: Aqueduct Racetrack, Little Guyana (Liberty Avenue), Resorts World New York City
+Civic groups (1): Howard Beach Lindenwood Civic Association
+
+## Community District 11 — Auburndale-Bayside-Douglaston
+
+Page: https://queenshub.pages.dev/district/QN11
+Neighborhoods: Bayside, Douglaston, Little Neck, Auburndale, Oakland Gardens, Hollis Hills
+Land area: 9.3 square miles
+
+Community Board:
+  - Chair: Paul DiBenedetto
+  - District manager: Joseph Marziliano
+  - Phone: 718-225-1054
+  - Email: qn11@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb11/index.page
+  - Meets: General board meeting: usually the first Monday of the month at 7:30 PM, with no meetings in July or August. Dates sometimes move, so check the list of meeting dates on the board's Meetings page. Meetings are held at Bayside High School, 32-24 Corporal Kennedy Street, Bayside, NY 11361, and are also streamed on Zoom. Register to speak at the public hearing by calling 718-225-1054. Cabinet meeting: second Wednesday, 9:30 AM.
+
+Elected officials covering this district:
+  - Council District 19 — Vickie Paladino, Republican, 718-619-8611 (covers 49% of the district)
+  - Council District 23 — Linda Lee, Democratic, 718-468-0137 (covers 41% of the district)
+  - Council District 20 — Sandra Ung, Democratic, 718-888-8747 (covers 10% of the district)
+  - Assembly District 26 — Edward C. Braunstein, Democratic, 718-357-3588 (covers 67% of the district)
+  - Assembly District 25 — Nily Rozic, Democratic, 718-820-0241 (covers 22% of the district)
+  - Assembly District 24 — David I. Weprin, Democratic, 718-454-3027 (covers 11% of the district)
+  - Senate District 11 — Toby Ann Stavisky, Democratic, 718-445-0004 (covers 51% of the district)
+  - Senate District 16 — John C. Liu, Democratic, 718-765-6675 (covers 49% of the district)
+  - Congressional District 6 — Grace Meng, Democratic, (718) 358-6364 (covers 52% of the district)
+  - Congressional District 3 — Thomas R. Suozzi, Democratic, (718) 631-0400 (covers 48% of the district)
+
+Landmarks: Alley Pond Park
+Civic groups (9): Alley Pond Environmental Center (APEC), Bayside Hills Civic Association, Bayside Village BID, Bellcourt Civic Association, Hollis Hills Civic Association, Auburndale Improvement Association, Inc., Douglaston Civic Association, Northwest Bayside Civic Association, Westmoreland Association
+
+## Community District 12 — Jamaica-St. Albans-Hollis
+
+Page: https://queenshub.pages.dev/district/QN12
+Neighborhoods: Jamaica, South Jamaica, Hollis, St. Albans, Springfield Gardens, Baisley Park, Rochdale Village
+Land area: 9.6 square miles
+
+Community Board:
+  - Chair: Rev. Carlene O. Thorbs
+  - District manager: Katherina Thompson
+  - Phone: 718-658-3308
+  - Email: qn12@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb12/index.page
+  - Meets: General board meeting: third Wednesday of the month at 7:00 PM (in December, the second Wednesday). Meetings are hybrid: recent ones were held at the Robert Ross Johnson Family Life Center, 172-17 Linden Boulevard, St. Albans, with a Zoom link. Cabinet meeting: fourth Wednesday, 10:00 AM.
+
+Elected officials covering this district:
+  - Council District 27 — Nantasha Williams, Democratic, 718-776-3700 (covers 53% of the district)
+  - Council District 28 — Ty Hankerson, Democratic, 718-206-2068 (East office); 718-307-5759 (West office) (covers 37% of the district)
+  - Council District 23 — Linda Lee, Democratic, 718-468-0137 (covers 6% of the district)
+  - Council District 31 — Selvena N. Brooks-Powers, Democratic, 718-471-7014 (Rockaway office); 718-527-4356 (Laurelton office) (covers 3% of the district)
+  - Council District 24 — James F. Gennaro, Democratic, 718-217-4969 (covers 2% of the district)
+  - Assembly District 32 — Vivian E. Cook, Democratic, 718-322-3975 (covers 45% of the district)
+  - Assembly District 29 — Alicia Hyndman, Democratic, 718-723-5412 (covers 36% of the district)
+  - Assembly District 33 — Clyde Vanel, Democratic, 718-479-2333 (covers 15% of the district)
+  - Assembly District 31 — Khaleel M. Anderson, Democratic, 718-327-1845 (covers 3% of the district)
+  - Assembly District 24 — David I. Weprin, Democratic, 718-454-3027 (covers under 1% of the district)
+  - Senate District 14 — Leroy Comrie, Democratic, 718-765-6359 (covers 55% of the district)
+  - Senate District 10 — James Sanders Jr., Democratic, 718-523-3069 (covers 36% of the district)
+  - Senate District 11 — Toby Ann Stavisky, Democratic, 718-445-0004 (covers 9% of the district)
+  - Congressional District 5 — Gregory W. Meeks, Democratic, (718) 725-6000 (covers 100% of the district)
+
+Landmarks: Addisleigh Park Historic District, Jamaica Center, Jamaica Performing Arts Center, King Manor Museum
+Civic groups (5): Downtown Jamaica Partnership, Jamaica Center for Arts & Learning (JCAL), Neighborhood Housing Services of Jamaica, Inc. (NHSJ), 180th Street BID, Addisleigh Park Civic Organization
+
+## Community District 13 — Queens Village-Bellerose-Rosedale
+
+Page: https://queenshub.pages.dev/district/QN13
+Neighborhoods: Queens Village, Glen Oaks, New Hyde Park, Bellerose, Floral Park, Cambria Heights, Laurelton, Rosedale, Brookville
+Land area: 12.6 square miles
+
+Community Board:
+  - Chair: Bryan J. Block
+  - District manager: Mark McMillan
+  - Phone: 718-464-9700
+  - Email: mmcmillan@qcb13.org
+  - Website: https://www.nyc.gov/site/queenscb13/index.page
+  - Meets: General board meeting: fourth Monday of the month unless otherwise noticed. Arrive around 7:00 PM; the meeting starts promptly at 7:30 PM. Recent general meetings were in person only, at Next City Church, 240-15 Hillside Avenue, Bellerose. Committee meetings run on Zoom, starting at 7:00 PM. Check the board's online calendar or call 718-464-9700 to confirm. Cabinet meeting: third Wednesday, 10:00 AM.
+
+Elected officials covering this district:
+  - Council District 31 — Selvena N. Brooks-Powers, Democratic, 718-471-7014 (Rockaway office); 718-527-4356 (Laurelton office) (covers 42% of the district)
+  - Council District 23 — Linda Lee, Democratic, 718-468-0137 (covers 38% of the district)
+  - Council District 27 — Nantasha Williams, Democratic, 718-776-3700 (covers 20% of the district)
+  - Assembly District 33 — Clyde Vanel, Democratic, 718-479-2333 (covers 39% of the district)
+  - Assembly District 29 — Alicia Hyndman, Democratic, 718-723-5412 (covers 22% of the district)
+  - Assembly District 31 — Khaleel M. Anderson, Democratic, 718-327-1845 (covers 20% of the district)
+  - Assembly District 26 — Edward C. Braunstein, Democratic, 718-357-3588 (covers 17% of the district)
+  - Assembly District 24 — David I. Weprin, Democratic, 718-454-3027 (covers 2% of the district)
+  - Senate District 11 — Toby Ann Stavisky, Democratic, 718-445-0004 (covers 38% of the district)
+  - Senate District 14 — Leroy Comrie, Democratic, 718-765-6359 (covers 36% of the district)
+  - Senate District 10 — James Sanders Jr., Democratic, 718-523-3069 (covers 26% of the district)
+  - Congressional District 5 — Gregory W. Meeks, Democratic, (718) 725-6000 (covers 65% of the district)
+  - Congressional District 3 — Thomas R. Suozzi, Democratic, (718) 631-0400 (covers 35% of the district)
+
+Landmarks: Queens County Farm Museum, TWA Hotel
+Civic groups (8): Eastern Queens Alliance, Inc., GatewayJFK, Queens Village Civic Association, Federated Blocks of Laurelton, Bellerose Commonwealth Civic Association, Queens Colony Civic Association, Rosedale Civic Association, Inc., Spring-Gar Community Civic Association
+
+## Community District 14 — The Rockaways
+
+Page: https://queenshub.pages.dev/district/QN14
+Neighborhoods: Far Rockaway, Bayswater, Edgemere, Arverne, Rockaway Beach, Rockaway Park, Belle Harbor, Neponsit, Rockaway Point, Breezy Point, Broad Channel
+Land area: 7.0 square miles
+
+Community Board:
+  - Chair: Dolores Orr
+  - District manager: Felicia Johnson
+  - Phone: 718-471-7300
+  - Email: qn14@cb.nyc.gov
+  - Website: https://www.nyc.gov/site/queenscb14/index.page
+  - Meets: Monthly board meeting: second Tuesday of the month, September to June, 7:00 PM. The board meets at one of two places, so check the agenda: the Knights of Columbus, 333 Beach 90th Street, Rockaway Beach, NY 11693, or the Bayswater Jewish Center, 23-55 Healy Avenue, Far Rockaway, NY 11691. Meetings are livestreamed on YouTube. Cabinet meeting: first Thursday of every other month, 9:30 AM.
+
+Elected officials covering this district:
+  - Council District 31 — Selvena N. Brooks-Powers, Democratic, 718-471-7014 (Rockaway office); 718-527-4356 (Laurelton office) (covers 55% of the district)
+  - Council District 32 — Joann Ariola, Republican, 718-738-1083 (Howard Beach office); 718-318-6411 (Rockaway office) (covers 45% of the district)
+  - Assembly District 23 — Stacey Pheffer Amato, Democratic, 718-945-9550 (covers 73% of the district)
+  - Assembly District 31 — Khaleel M. Anderson, Democratic, 718-327-1845 (covers 27% of the district)
+  - Senate District 10 — James Sanders Jr., Democratic, 718-523-3069 (covers 100% of the district)
+  - Congressional District 5 — Gregory W. Meeks, Democratic, (718) 725-6000 (covers 100% of the district)
+
+Landmarks: Jacob Riis Park, Jamaica Bay Wildlife Refuge, Rockaway Beach and Boardwalk
+Civic groups (10): Belle Harbor Property Owners Association, RISE (Rockaway Initiative for Sustainability and Equity), Rockaway Development & Revitalization Corporation, Breezy Point Cooperative, Inc., Broad Channel Civic Association, Neponsit Property Owners Association, Rockaway Beach Civic Association, Arverne Civic Association, Bayswater Civic Association, Beachside Bungalow Preservation Association
+
+## Contact
+
+Built and maintained by axismecca, a Queens-based creative agency.
+queens@axismecca.com · https://axismecca.com
